@@ -6,7 +6,7 @@ Donc, il y a 2 parties à cela, créer le jeu d'échantillons (the sample set) e
 
 On utilise généralement [POSTMan](https://www.postman.com/) pour tester les requêtes, bien que **clinFHIR** dispose également d'une application de [requête de serveur](http://clinfhir.com/query.html) .
 
-Pour créer le jeu d'échantillons, on utilise le [clinFHIR GraphBuilder](http://gb2.clinfhir.com/) qui a été conçu à cet effet! Eh bien, cela a commencé comme un outil pédagogique, mais il est devenu plus utile que cela. La dernière version utilise une API fournie de [MITRE](https://health.mitre.org/), essentiellement est une façade de service à l'[application sushi](https://fshschool.org/docs/sushi/) qui implémente le [langage spécifique au domaine FSH](https://fshschool.org/) pour produire des artefacts FHIR.
+Pour créer le jeu d'échantillons, on utilise le [clinFHIR GraphBuilder](http://gb2.clinfhir.com/) qui a été conçu à cet effet! Eh bien, cela a commencé comme un outil pédagogique, mais il est devenu plus utile que cela. La dernière version utilise une API fournie de [MITRE](https://health.mitre.org/), essentiellement est une façade de service à l'[application sushi](https://github.com/nizarbs2508/SUSHI-FHIR/wiki) qui implémente le [langage spécifique au domaine FSH](https://github.com/nizarbs2508/OUTILS-FHIR-FSH/wiki) pour produire des artefacts FHIR.
 
 Chaque ressource dans **GraphBuilder** est associée à un script **FSH** qui est ensuite converti en une ressource FHIR par l'API sushi.
 
