@@ -15,4 +15,9 @@ Il existe 2 types de référence: simple et dorsale.
 
 Voici le graphique des données du laboratoire :  
   
-![](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/img2.png)
+![](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/img2.png)  
+  
+  
+  
+[![precedent.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/left.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Ajout-des-ressources-au-graphique)
+[![suivant.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/right.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Ajout-du-contenu-des-ressources)
