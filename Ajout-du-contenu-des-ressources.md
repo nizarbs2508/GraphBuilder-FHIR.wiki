@@ -35,4 +35,8 @@ Voici un exemple d'élément manquant:
   
 Assurons-nous de cliquer sur le bouton **Enregistrer** en haut à droite pour enregistrer les modifications.   
   
-Notons que nous pouvons enregistrer **FSH** même s'il y a des erreurs, mais elles devront être corrigées avant d'enregistrer la ressource sur le serveur FHIR.
+Notons que nous pouvons enregistrer **FSH** même s'il y a des erreurs, mais elles devront être corrigées avant d'enregistrer la ressource sur le serveur FHIR.  
+  
+  
+[![precedent.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/left.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Cr%C3%A9ation-des-r%C3%A9f%C3%A9rences-entre-les-%C3%A9l%C3%A9ments)
+[![suivant.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/right.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Enregistrement-des-ressources-sur-le-serveur-FHIR)
