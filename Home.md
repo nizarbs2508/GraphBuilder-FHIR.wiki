@@ -8,7 +8,7 @@
 
 [Ajout du contenu des ressources](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Ajout-du-contenu-des-ressources)
 
-Enregistrement des ressources sur le serveur FHIR
+[Enregistrement des ressources sur le serveur FHIR](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Enregistrement-des-ressources-sur-le-serveur-FHIR)
 
-Conclusion
+[Conclusion](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Conclusion)
 
