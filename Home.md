@@ -1,4 +1,4 @@
-![](https:  github.com nizarbs2508 GraphBuilder FHIR blob main image img5.png)  
+![](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/img5.png) 
   
   
 [Introduction](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Introduction)
