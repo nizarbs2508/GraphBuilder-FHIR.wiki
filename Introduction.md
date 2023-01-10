@@ -10,4 +10,4 @@ Pour créer le jeu d'échantillons, on utilise le [clinFHIR GraphBuilder](http:/
 
 Chaque ressource dans **GraphBuilder** est associée à un script **FSH** qui est ensuite converti en une ressource FHIR par l'API sushi.
 
-GraphBuilder est raisonnablement compliqué, et le processus global pour créer des exemples de données est le suivant.
+GraphBuilder est raisonnablement compliqué, et le processus global pour créer des exemples de données est expliqué dans les sections qui suivent.
