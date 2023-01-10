@@ -13,4 +13,4 @@
 [Conclusion](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Conclusion)
   
   
-[![suivant.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/images/right.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Introduction)
+[![suivant.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/right.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Introduction)
