@@ -6,7 +6,7 @@ Commencer par le serveur public HAPI.
 
 Nous pouvons également sélectionner l'option "multi-vues". Cela nous permet de créer différents ensembles d'échantillons de données, ce qui est utile lorsqu'il y a beaucoup de données à visualiser.
   
-Voici une capture d'écran de création d'un nouveau projet que j'ai créé:
+Voici une capture d'écran de création d'un nouveau projet sur http://gb2.clinfhir.com:
   
 ![](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/img1.png)
   
