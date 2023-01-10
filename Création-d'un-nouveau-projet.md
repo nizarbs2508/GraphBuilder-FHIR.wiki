@@ -10,4 +10,8 @@ Voici une capture d'écran de création d'un nouveau projet sur http://gb2.clinf
   
 ![](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/img1.png)
   
-Une fois enregistré, le projet est stocké dans le cache du navigateur local et affiché à l'écran, cliquer dessus pour le sélectionner. La vue initiale (graphique) s'affiche.
+Une fois enregistré, le projet est stocké dans le cache du navigateur local et affiché à l'écran, cliquer dessus pour le sélectionner. La vue initiale (graphique) s'affiche.  
+  
+  
+[![precedent.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/left.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Introduction)
+[![suivant.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/right.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Ajout-des-ressources-au-graphique)
