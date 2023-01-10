@@ -31,4 +31,8 @@ S'il y a des erreurs, elles seront affichées au-dessus de la zone de texte et n
 
 Voici un exemple d'élément manquant:  
   
-![](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/img4.png)
+![](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/img4.png)  
+  
+Assurons-nous de cliquer sur le bouton **Enregistrer** en haut à droite pour enregistrer les modifications.   
+  
+Notons que nous pouvons enregistrer **FSH** même s'il y a des erreurs, mais elles devront être corrigées avant d'enregistrer la ressource sur le serveur FHIR.
