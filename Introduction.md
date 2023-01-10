@@ -1,3 +1,7 @@
+GraphBuilder2 est une application conçue pour aider les gens à comprendre [HL7 FHIR](http://hl7.org/fhir/index.html), en particulier la façon dont les instances de ressources individuelles sont reliées entre elles par des références entre elles pour représenter un scénario spécifique.   
+  
+Par défaut, il crée des instances de ressources basées sur la norme principale FHIR R4, mais peut également prendre en charge un certain nombre de guides de mise en œuvre, avec des types de ressources profilés.
+
 L'API FHIR est définie par la [norme FHIR](http://hl7.org/fhir/http.html), mais les parties implémentées par un système donné varient énormément, en particulier en ce qui concerne les fonctionnalités de l'API telles que le [chaînage](http://hl7.org/fhir/search.html#chaining), [le chaînage inversé](http://hl7.org/fhir/search.html#has) et le paramètre de recherche [_include](http://hl7.org/fhir/search.html#revinclude)
 
 Ce qui est très utile, c'est de créer un petit ensemble d'exemples de données et de les enregistrer sur un serveur FHIR générique (Utiliser généralement le [serveur HAPI](https://hapifhir.io/)). Ensuite, nous pouvons tester les appels d'API par rapport à cet exemple d'ensemble de données pour s'assurer qu'on a la bonne syntaxe et qu'ils renvoient les résultats qu'on s'attend.
