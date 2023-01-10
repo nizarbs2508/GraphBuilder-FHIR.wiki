@@ -16,4 +16,8 @@ Si tout se passe bien, les ressources seront enregistrées sur le serveur, toute
 
 Nous pouvons enregistrer une vue autant de fois que nous le souhaitons.   
   
-Si la ressource change, une nouvelle version sera créée sur le serveur.
+Si la ressource change, une nouvelle version sera créée sur le serveur.  
+  
+  
+[![precedent.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/left.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Ajout-du-contenu-des-ressources)
+[![suivant.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/right.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Conclusion)
