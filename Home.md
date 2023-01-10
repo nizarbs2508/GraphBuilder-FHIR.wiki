@@ -6,9 +6,9 @@
 
 [Création des références entre les éléments](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Cr%C3%A9ation-les-r%C3%A9f%C3%A9rences-entre-les-%C3%A9l%C3%A9ments)
 
-Ajout du contenu des ressources
+[Ajout du contenu des ressources](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Ajout-du-contenu-des-ressources)
 
-Enregistrement les ressources sur le serveur FHIR
+Enregistrement des ressources sur le serveur FHIR
 
 Conclusion
 
