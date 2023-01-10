@@ -14,4 +14,7 @@ L'autre chose à mentionner est la bibliothèque. Par défaut, le projet est enr
 
 Il y a un bouton vert "Télécharger dans la bibliothèque" en haut qui fait cela. Dans la boîte de dialogue, il y a une URL vers l'entrée de la bibliothèque, nous pouvons copier cette URL et l'envoyer à d'autres pour la voir.  
   
-L'exemple que j'ai créé est disponible à l'adresse suivante http://gb2.clinfhir.com#id1673343456487. Vous pouvez le télécharger et appliquer des modifications sur les différents ressources.
+L'exemple que j'ai créé est disponible à l'adresse suivante http://gb2.clinfhir.com#id1673343456487. Vous pouvez le télécharger et appliquer des modifications sur les différents ressources.  
+  
+  
+[![precedent.png](https://github.com/nizarbs2508/GraphBuilder-FHIR/blob/main/image/left.png)](https://github.com/nizarbs2508/GraphBuilder-FHIR/wiki/Enregistrement-des-ressources-sur-le-serveur-FHIR)
